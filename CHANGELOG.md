@@ -5,3 +5,6 @@
 ### Added
 - Login form
 - Page heade
+
+### Fixed
+- Layout improvements for release
